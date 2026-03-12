@@ -9,8 +9,8 @@ Utilidad simple para convertir `cty.plist` a un diccionario JSON (`cty_dict.json
 ## Descargar `cty.plist`
 
 1. Abre https://www.country-files.com/contest/
-2. En el menú **Contest**, entra al anuncio de la versión más reciente.
-3. En la sección **Download**, descarga el archivo plist.
+2. En el menú lateral **Contest**, entra al anuncio de la versión más reciente.
+3. En la sección **Download**, descarga el archivo XML.
 4. Si el navegador lo abre en pantalla, guarda el enlace con clic derecho.
 5. Coloca el archivo como `cty.plist` en la raíz del proyecto.
 

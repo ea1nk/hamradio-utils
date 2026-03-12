@@ -9,7 +9,7 @@ Small utility to convert `cty.plist` into a JSON dictionary file (`cty_dict.json
 ## Download `cty.plist`
 
 1. Open https://www.country-files.com/contest/
-2. In the **Contest** menu, open the latest release announcement.
+2. In the side **Contest** menu, open the latest release announcement.
 3. In the **Download** section, download the plist file.
 4. If your browser shows the file instead of downloading it, use right click and save the link.
 5. Save it as `cty.plist` in the project root.
